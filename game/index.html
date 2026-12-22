@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable sealed-bid duel arena</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">BA</span><div>
+    <h1>BotArena</h1><p>Sealed-bid delivery duels · deterministic replay</p>
+  </div></div>
+  <nav class="tabs" id="tabs">
+    <button data-screen="arena" class="active">Arena</button>
+    <button data-screen="replay">Replay</button>
+    <button data-screen="leaderboard">Leaderboard</button>
+    <button data-screen="compare">Version compare</button>
+    <button data-screen="developer">Developer</button>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="rules-strip">
+  30 orders · size 1–5 · ceiling 8–28 · start capacity 24 · cost 3/unit ·
+  valid bid &gt; cost and ≤ ceiling · lowest valid bid wins · seat A wins ties ·
+  winner earns bid − cost · same sequence twice, seats swapped · higher total wins
+</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
